@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="all.min.css">
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Yummy</title>
+    <link rel="icon" href="img/logo.png">
+</head>
+
+<body class="bg-black">
+    <main>
+
+
+        <nav
+            class=" bg-light offcanvas-header  d-flex flex-column position-fixed p-2  top-0 start-0 vh-100  justify-content-between align-items-center">
+
+
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" style="width: 5rem;" alt="Yummy Logo">
+            </a>
+
+
+
+
+
+            <span class="" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop"
+                aria-controls="staticBackdrop"><i class="fa-solid fa-bars fa-xl" style="color: #000000;"></i></span>
+
+
+
+
+            <div class="social-icons d-flex flex-column gap-3">
+                <a href="#"><i class="fa-solid fa-globe fa-xl" style="color: #000000;"></i></a>
+                <a href="#"><i class="fa-solid fa-share-nodes fa-xl" style="color: #000000;"></i></a>
+
+            </div>
+
+
+
+
+        </nav>
+
+
+
+
+
+        <div class="bg-black offcanvas  offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop"
+            aria-labelledby="staticBackdropLabel">
+
+
+            <div class=" offcanvas-header w-100">
+                <ul class="bar-nav list-unstyled fs-5">
+                    <li><a class=" text-decoration-none" id="Search" href="#">Search</a></li>
+                    <li><a class=" text-decoration-none" id="CategoriesLink" href="#">Categories</a></li>
+                    <li><a class=" text-decoration-none" id="areaLink" href="#">Area</a></li>
+                    <li><a class=" text-decoration-none" id="ingredientsLink" href="#">Ingredients</a></li>
+                    <li><a class=" text-decoration-none" id="ContactUS" href="#">Contact US</a></li>
+                </ul>
+                <button type="button" class=" butnClose btn-close bg-white" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+            </div>
+
+
+
+        </div>
+
+
+        <section id="inputs" class="d-none  fixed-top my-3">
+            <div class="container ">
+                <div class="row justify-content-center">
+                    <div class="col-md-4">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control bg-black" id="searchName"
+                                placeholder="Search By Name">
+                            <label for="searchName" class="text-light">Search By Name</label>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="form-floating mb-3">
+                            <input type="text" class="form-control bg-black" id="searchLetter" maxlength="1"
+                                placeholder="Search By First Letter">
+                            <label for="searchLetter" class="text-light">Search By First Letter</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <section id="secsearch" class="text-center d-none m-5">
+            <div class="container my-5">
+                <div id="searchrow" class="row g-3 py-5">
+
+
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+        <section id="pagemeals" class="text-center">
+            <div class="container">
+                <div id="row" class="row g-3 py-5">
+
+
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+        <section id="secDetals">
+
+        </section>
+
+
+
+
+
+        <section id="secCategories" class="d-none">
+            <div class="container">
+                <div id="categories" class="row g-3 py-5">
+
+                </div>
+
+        </section>
+
+
+        <section id="pageallcategories" class="text-center">
+            <div class="container">
+                <div id="rowcategories" class="row g-3 py-5">
+
+
+                </div>
+            </div>
+
+        </section>
+
+
+
+
+
+
+        <section id="secArea" class="d-none">
+            <div class="container">
+                <div id="Rowarea" class="row g-5">
+
+                </div>
+
+        </section>
+
+
+        <section id="secingredient">
+            <div class="container">
+                <div id="RowIngredient" class="row g-5">
+
+                </div>
+
+        </section>
+
+
+
+
+
+
+    </main>
+
+    <script src="bootstrap.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

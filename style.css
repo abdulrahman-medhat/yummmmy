@@ -1,0 +1,75 @@
+.caption {
+  display: flex;
+  align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.789);
+    transition: all 1s;
+    transform: translateY(100%);
+    opacity: 0;
+}
+
+.captionDescription{
+    text-align: center;
+    
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(255, 255, 255, 0.778);
+    transition: all 1s;
+    transform: translateY(100%);
+    opacity: 0;
+}
+.ineer:hover .captionDescription {
+    transform: translateY(0);
+    opacity: 1;
+}
+.ineer:hover .caption {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.ineer {
+    overflow: hidden;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.details span {
+    background-color: rgb(23, 200, 200);
+    text-align: center;
+    border-radius: 10px;
+    width: 20%;
+}
+
+.links span {
+    text-align: center;
+    width: 5rem;
+}
+
+.bar-nav li a{
+    color: rgb(255, 255, 255);
+   
+
+    
+}
+.butnClose{
+    position: absolute;
+    top:7%;
+    right: 8%;
+}
+.bar-nav li{
+    margin: 20px;
+}
